@@ -3,7 +3,7 @@
   "lockfileVersion": 1,
   "dependencies": {
     "prompt-sync": "^4.2.0",
-    "puppeteer": "^1.4.0"
+    "puppeteer": "^24.15.0"
   },
   "name": "pup-face",
   "description": "A simple facebook example with Puppeteer:\r https://github.com/GoogleChrome/puppeteer",
